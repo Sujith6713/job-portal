@@ -7,17 +7,20 @@ A modern, full-stack Job Portal built with the powerful **MERN stack** — enabl
 ## ✨ Features
 
 ### ✅ General
+
 - 🔐 **Authentication System** — Secure login & registration using JWT
 - 👥 **Role-Based Access** — Separate dashboards for students and recruiters
 - 🌐 **Clean, Responsive UI** — Built with Tailwind CSS & shadcn/ui
 - 🎯 **Dynamic Routing & State Management** — Smooth navigation across the app
 
 ### 🎓 Student Role
+
 - Browse and search job listings
 - Apply to jobs with one click
 - Track application status in personal dashboard
 
 ### 🧑‍💼 Recruiter Role
+
 - Post new job opportunities
 - View applicants for each job
 - Edit or delete job postings
@@ -39,6 +42,7 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 ## 🛠️ Tech Stack
 
 ### 🧑‍💻 Frontend
+
 - **React.js** – Component-based architecture
 - **Tailwind CSS** – Utility-first CSS for clean, responsive UI
 - **shadcn/ui** – Beautiful, headless UI components
@@ -47,6 +51,7 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 - **Axios** – API communication
 
 ### 🖥️ Backend
+
 - **Node.js** – Server-side JavaScript runtime
 - **Express.js** – Web framework for APIs
 - **MongoDB** – NoSQL database for storing user/job data
@@ -60,7 +65,6 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 ### job-portal/ ├── client/ # React + Tailwind frontend │ ├── components/ │ ├── pages/ │ └── ... ├── server/ # Express backend API │ ├── routes/ │ ├── controllers/ │ └── models/ └── README.md
 
 ---
-
 
 ---
 
@@ -81,11 +85,12 @@ The UI is built with **Tailwind CSS** and enhanced with **shadcn/ui** components
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shubham79a/job-portal.git
+git clone https://github.com/Sujith79a/job-portal.git
 cd job-portal
 ```
 
 ### 2. Setup Environment Variables
+
 Create a .env file inside the server/ directory with:
 
 ```bash
@@ -97,7 +102,7 @@ CLOUDINARY_API_KEY = ""
 CLOUDINARY_SECRET_KEY = ""
 CLOUDINARY_NAME = ""
 
-NODE_ENV === ""
+NODE_ENV=""
 ```
 
 ### 3. Install Dependencies
@@ -125,25 +130,26 @@ npm start
 ```
 
 ### Open in browser:
+
 - **Frontend → http://localhost:5137**
 - **Backend → http://localhost:5000**
 
 ---
 
-
 ## 📜 License
+
 - **This project is open-source and licensed under the MIT License.**
 
 ---
 
-
 ## 👨‍💻 Author
-- **Made with 💙 by Shubham**
-- **🔗 Connect on [LinkedIn](https://www.linkedin.com/in/shubham-kumar-894799290/)
+
+- **Made with 💙 by Sujith**
+- \*\*🔗 Connect on [LinkedIn](https://www.linkedin.com/in/Sujith67)
 
 ---
 
-
 ## 🙌 Contributions
+
 **Feel free to fork the repo, submit issues, or open a pull request.**
 **Suggestions and contributions are always welcome!**
