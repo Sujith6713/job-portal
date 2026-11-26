@@ -59,7 +59,7 @@ const CompaniesTable = () => {
 
     try {
       const response = await axios.delete(
-        `http://localhost:3000/api/v1/company/delete/${companyId}`,
+        `https://job-portal-262g.onrender.com/api/v1/company/delete/${companyId}`,
         {
           withCredentials: true,
         },
